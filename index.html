@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Emmanuel Portfolio — Web Developer</title>
+    <meta name="description"
+        content="Minimalist portfolio of a front-end web developer specializing in HTML, CSS, and JavaScript." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="cpj.css" />
+<script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=H_PDi217egfT5afQdX1FpSPZ9lSmSTXrUDsgo1EPzHpv4g4Yt2uQweI-Tgt0v4lSbVZ7RZXllCky_tZYbG0Pe4nvmQoO9AXCIS_ArL2dZxU" charset="UTF-8"></script></head>
+
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav id="navbar" class="navbar">
+        <div class="container nav-inner">
+            <a href="#" id="nav-logo" class="logo">
+                <span class="logo-bracket">{</span> dev <span class="logo-bracket">}</span>
+            </a>
+            <ul id="nav-links" class="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button id="menu-toggle" class="menu-toggle" aria-label="Toggle menu">
+                <span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <header id="hero" class="section hero">
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <p class="hero-greeting reveal">Hi, I'm</p>
+                <h1 class="hero-name reveal">Emmanuel<span class="accent">.</span></h1>
+                <p class="hero-role reveal">Front-End Web Developer</p>
+                <p class="hero-bio reveal">
+                    I craft clean, responsive, and interactive websites using
+                    <strong>HTML</strong>, <strong>CSS</strong>, and <strong>JavaScript</strong> —
+                    nothing more, nothing less.
+                </p>
+                <div class="hero-actions reveal">
+                    <a href="#projects" class="btn btn-primary">View Work</a>
+                    <a href="#contact" class="btn btn-ghost">Say Hello</a>
+                </div>
+            </div>
+            <div class="hero-visual reveal">
+                <div class="code-window">
+                    <div class="window-dots">
+                        <span style="background:#ff5f57"></span>
+                        <span style="background:#febc2e"></span>
+                        <span style="background:#28c840"></span>
+                    </div>
+                    <pre class="code-block"><code><span class="code-keyword">const</span> <span class="code-var">developer</span> = {
+  <span class="code-key">name</span>: <span class="code-string">"Emmanuel"</span>,
+  <span class="code-key">skills</span>: [<span class="code-string">"HTML"</span>, <span class="code-string">"CSS"</span>, <span class="code-string">"JS"</span>],
+  <span class="code-key">passion</span>: <span class="code-string">"clean code"</span>,
+  <span class="code-key">available</span>: <span class="code-bool">true</span>
+};</code></pre>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-cue">
+            <span>scroll</span>
+            <div class="scroll-bar"></div>
+        </div>
+    </header>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="section about">
+        <div class="container about-grid">
+            <div class="section-label reveal">
+                <span class="label-number">01</span>
+                <span class="label-line"></span>
+                <span class="label-text">About</span>
+            </div>
+            <div class="about-content reveal">
+                <h2 class="section-heading">A bit about me<span class="accent">.</span></h2>
+                <p>
+                    I'm a front-end developer who fell in love with the web.
+                    I believe great design is invisible — it just works. My toolbox is intentionally
+                    simple: semantic <strong>HTML</strong>, modern <strong>CSS</strong>, and vanilla
+                    <strong>JavaScript</strong>. No frameworks, no bloat — just fast, accessible websites.
+                </p>
+                <p>
+                    When I'm not coding, I'm exploring typography, learning design principles,
+                    or contributing to open-source projects. I care deeply about performance,
+                    accessibility, and user experience.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section id="skills" class="section skills">
+        <div class="container">
+            <div class="section-label reveal">
+                <span class="label-number">02</span>
+                <span class="label-line"></span>
+                <span class="label-text">Skills</span>
+            </div>
+            <h2 class="section-heading reveal">What I work with<span class="accent">.</span></h2>
+
+            <div class="skills-grid">
+                <div class="skill-card reveal" id="skill-html">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path d="M4 3l1.8 16.2L12 21l6.2-1.8L20 3H4z" />
+                            <path d="M7.5 7h9l-.3 3H8.3l.3 3h7.5l-.5 5-3.6 1-3.6-1-.2-2.5" />
+                        </svg>
+                    </div>
+                    <h3>HTML</h3>
+                    <p>Semantic markup, accessibility-first, SEO-friendly structure.</p>
+                </div>
+                <div class="skill-card reveal" id="skill-css">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path d="M4 3l1.8 16.2L12 21l6.2-1.8L20 3H4z" />
+                            <path d="M16 7H8l.3 3h7.2l-.5 5-3 1-3-1-.2-2" />
+                        </svg>
+                    </div>
+                    <h3>CSS</h3>
+                    <p>Responsive layouts, animations, Grid, Flexbox, custom properties.</p>
+                </div>
+                <div class="skill-card reveal" id="skill-js">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <rect x="3" y="3" width="18" height="18" rx="2" />
+                            <path d="M12 8v6.5c0 1.4-1 2.5-2.5 2.5" />
+                            <path d="M15.5 8v3c0 1 .7 1.5 1.5 1.5s1.5-.5 1.5-1.5V8" />
+                        </svg>
+                    </div>
+                    <h3>JavaScript</h3>
+                    <p>DOM manipulation, async patterns, APIs, interactive experiences.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects" class="section projects">
+        <div class="container">
+            <div class="section-label reveal">
+                <span class="label-number">03</span>
+                <span class="label-line"></span>
+                <span class="label-text">Projects</span>
+            </div>
+            <h2 class="section-heading reveal">Selected work<span class="accent">.</span></h2>
+
+            <div class="projects-list">
+                <!-- Project 1 -->
+                <article class="project-card reveal" id="project-1">
+                    <div class="project-info">
+                        <span class="project-num">01</span>
+                        <h3 class="project-title">Rock, Paper, Scissors</h3>
+                        <p class="project-desc">A classic game built with HTML, CSS & JavaScript. Features
+                            animated buttons, game logic, and score tracking.</p>
+                        <div class="project-tags">
+                            <span>HTML</span><span>CSS</span><span>JavaScript</span>                        </div>
+                        <div class="project-links">
+                            <a href="file:///C:/Users/USER.WINDOWS-63EJ04V/Desktop/form/a%20responsive%20des/rps/rock.html" class="project-link">Live Demo →</a>
+                            <a href="#" class="project-link">Source Code →</a>
+                        </div>
+                    </div>
+                    <div class="project-preview">
+                        <div class="preview-placeholder">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1"> <img src="www.google.com - Google Chrome 18_03_2026 16_12_35.png" alt="">
+                                <path d="M3 15l4-8 4 6 4-4 6 10H3z" />
+                                <circle cx="18" cy="6" r="2.5" />
+                            </svg>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card reverse reveal" id="project-2">
+                    <div class="project-info">
+                        <span class="project-num">02</span>
+                        <h3 class="project-title">Hotel Website</h3>
+                        <p class="project-desc">A responsive hotel website built with HTML, CSS, and JavaScript. Features
+                            a modern design, booking system, and image gallery.</p>
+                        <div class="project-tags">
+                            <span>HTML</span><span>CSS Grid</span><span>JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="file:///C:/Users/USER.WINDOWS-63EJ04V/Desktop/form/a%20responsive%20des/muna/home.html" class="project-link">Live Demo →</a>
+                            <a href="#" class="project-link">Source Code →</a>
+                        </div>
+                    </div>
+                    <div class="project-preview">
+                        <div class="preview-placeholder">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1"> <img src="www.google.com - Google Chrome 18_03_2026 16_13_06.png" alt="">
+                                <rect x="3" y="3" width="7" height="9" rx="1" />
+                                <rect x="14" y="3" width="7" height="5" rx="1" />
+                                <rect x="14" y="12" width="7" height="9" rx="1" />
+                                <rect x="3" y="16" width="7" height="5" rx="1" />
+                            </svg>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <!-- <article class="project-card reveal" id="project-3">
+                    <div class="project-info">
+                        <span class="project-num">03</span>
+                        <h3 class="project-title">Portfolio Generator</h3>
+                        <p class="project-desc">A single-page tool that lets users fill in details and instantly preview
+                            their portfolio in a clean layout.</p>
+                        <div class="project-tags">
+                            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">Live Demo →</a>
+                            <a href="#" class="project-link">Source Code →</a>
+                        </div>
+                    </div>
+                    <div class="project-preview">
+                        <div class="preview-placeholder">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1">
+                                <rect x="2" y="3" width="20" height="14" rx="2" />
+                                <path d="M8 21h8M12 17v4" />
+                            </svg>
+                        </div>
+                    </div>
+                </article> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section contact">
+        <div class="container contact-inner">
+            <div class="section-label reveal">
+                <span class="label-number">04</span>
+                <span class="label-line"></span>
+                <span class="label-text">Contact</span>
+            </div>
+            <h2 class="section-heading contact-heading reveal">
+                Let's build something<br />together<span class="accent">.</span>
+            </h2>
+            <p class="contact-sub reveal">
+                Have a project in mind or just want to chat? Drop me a message.
+            </p>
+            <a href="mailto:edanladi219@gmail.com.dev" id="contact-email-btn" class="btn btn-primary btn-lg reveal">
+                edanladi219@gmail.com
+            </a>
+            <div class="contact-socials reveal">
+                <a href="edanladi219-sudo" class="social-link" aria-label="GitHub">GitHub</a>
+                <span class="social-dot"></span>
+                <a href="#" class="social-link" aria-label="LinkedIn">LinkedIn</a>
+                <span class="social-dot"></span>
+                <a href="#" class="social-link" aria-label="Twitter">Twitter</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 Emmanuel. Built with vanilla HTML, CSS &amp; JS.</p>
+        </div>
+    </footer>
+
+    <script src="cpj.js"></script>
+</body>
+
+</html>
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="cpj.css">
+</head>
+<body>
+   <header>
+      <nav class="logo">
+        <div class="dev"><span class="bracket">{</span> Emmanuel <span class="bracket">}</span></div>
+        <div class="lim">
+          <li>
+          <a href="">About</a>
+          <a href="">Skills</a>
+          <a href="">Projects</a>
+          <a href="">Contact</a>
+        </li>
+        </div>
+      </nav>
+   </header>
+   <div class="star">
+     <p id="head">Hi, i'm</p>
+     <strong id="name1">Emmanuel<span id="dot">.</span></strong>
+     <p id="dott">Front-End Web Developer</p>
+     <p id="down">I craft clean, responsive, and interactive websites using <strong id="name">HTML</strong>,<strong id="name">CSS</strong>, and <strong id="name">JavaScript</strong>--nothing more, nothing less.</p>
+     <button id="say">say hello</button> <button id="view">view work</button>
+   </div>
+   
+
+
+    <script src="cpj.js"></script>
+</body>
+</html> -->
